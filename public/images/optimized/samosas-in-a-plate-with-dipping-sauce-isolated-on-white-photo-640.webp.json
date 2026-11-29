@@ -1,0 +1,13 @@
+{
+  "prompt": "Origin: responsive optimized WebP derivative of ../samosas-in-a-plate-with-dipping-sauce-isolated-on-white-photo.webp. Source photograph supplied in the user workspace; original source branding retained where present. See parent sidecar for original provenance. No AI image generation.",
+  "createdAt": "2026-11-29T17:33:43.104266+00:00",
+  "derivedFrom": "../samosas-in-a-plate-with-dipping-sauce-isolated-on-white-photo.webp",
+  "parentProvenance": "../samosas-in-a-plate-with-dipping-sauce-isolated-on-white-photo.webp.json",
+  "sourceProvenance": {
+    "prompt": "Origin: user-supplied workspace photograph, original filename samosas-in-a-plate-with-dipping-sauce-isolated-on-white-photo.webp. Used as illustrative demo content; source branding retained. No AI image generation or pixel edits.",
+    "createdAt": "2026-11-29T16:13:23.045Z"
+  },
+  "transformations": [
+    "responsive resize and WebP optimization"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Origin: responsive optimized WebP derivative of ../mirchi-bajji-mirapakaya-bajji-swasthi.webp. Source photograph supplied in the user workspace; original source branding retained where present. See parent sidecar for original provenance. No AI image generation.",
+  "createdAt": "2026-11-29T17:33:43.104266+00:00",
+  "derivedFrom": "../mirchi-bajji-mirapakaya-bajji-swasthi.webp",
+  "parentProvenance": "../mirchi-bajji-mirapakaya-bajji-swasthi.webp.json",
+  "sourceProvenance": {
+    "prompt": "Origin: user-supplied workspace photograph, original filename mirchi-bajji-mirapakaya-bajji-swasthi.webp. Used as illustrative demo content; source branding retained. No AI image generation or pixel edits.",
+    "createdAt": "2026-11-29T16:13:22.842Z"
+  },
+  "transformations": [
+    "responsive resize and WebP optimization"
+  ]
+}
